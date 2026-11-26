@@ -1,0 +1,13 @@
+<gsmarkup>
+  <objects>
+    <menu type="main">
+      <menu title="Info">
+        <menuItem title="Info Panel..." keyEquivalent="" action="orderFrontStandardInfoPanel:" />
+        <menuItem title="Preferences..." keyEquivalent="" action="openPreferences:" />
+        <menuItem title="Help..." keyEquivalent="?" action="orderFrontHelpPanel:" />
+      </menu>
+      <menuItem title="Prediction" keyEquivalent="" action="showPrediction:" />
+      <menuItem title="Quit" keyEquivalent="q" action="terminate:" />
+    </menu>
+  </objects>
+</gsmarkup>

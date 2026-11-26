@@ -1,0 +1,9 @@
+/* Localizable strings for Meteo */ 
+
+/* PredictionController */
+"Weather Prediction" = "Weather Prediction";
+
+/* PreferencesController */
+"Preferences" = "Preferences";
+"Location:" = "Location:";
+"Cancel" = "Cancel"; 

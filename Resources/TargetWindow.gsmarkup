@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<!DOCTYPE gsmarkup>
+<!-- Meteo Prediction Window
+(c) 2026 - Patrick Cardona
+An Agnostep Application
+Under MIT License -->
+<gsmarkup>
+  
+  <objects>
+    <window title="Meteo Prediction" id="targetWindow" delegate="#myDelegate">
+    
+      <view width="900" height="600">
+      
+      </view>
+    
+  </window>
+  </objects>
+  
+  <connectors>
+   <outlet source="#NSOwner" target="#targetWindow" key="targetWindow"/>
+  </connectors>
+  
+</gsmarkup>
