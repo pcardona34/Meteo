@@ -28,7 +28,7 @@
 - (void) performPrediction;
 - (void) waitForHelperAndClose;
 - (void) closeWindow;
-- (BOOL) checkHelper ;
+- (BOOL) checkHelper;
 - (BOOL) checkScript;
 
 @end
