@@ -228,11 +228,11 @@
     NSRectFillUsingOperation(NSMakeRect(0, 0, size.width, size.height),
                          NSCompositeSourceOver);
 
-    NSDictionary *attributes = @{
-    NSFontAttributeName: [NSFont boldSystemFontOfSize:11],
-    NSForegroundColorAttributeName: [NSColor whiteColor],
-    };
-
+    NSDictionary *attributes = [NSDictionary dictionaryWithObjectsAndKeys:
+	 [NSFont boldSystemFontOfSize:11], NSFontAttributeName, 
+    [NSColor whiteColor], NSForegroundColorAttributeName,
+		nil];
+    
     NSAttributedString *attributedText =
         [[NSAttributedString alloc] initWithString:text attributes:attributes];
 
